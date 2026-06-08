@@ -1,0 +1,32 @@
+[
+    {
+        "File Name":"accounts.pdf",
+        "Category":"Finance",
+        "Confidence":0.70
+    },
+    {
+        "File Name":"claim_2026.pdf",
+        "Category":"Finance",
+        "Confidence":0.80
+    },
+    {
+        "File Name":"health_summary.pdf",
+        "Category":"Medical",
+        "Confidence":0.86
+    },
+    {
+        "File Name":"lab_result_update.pdf",
+        "Category":"Medical",
+        "Confidence":0.84
+    },
+    {
+        "File Name":"training_certificate.pdf",
+        "Category":"Education",
+        "Confidence":0.80
+    },
+    {
+        "File Name":"workshop_records.pdf",
+        "Category":"Education",
+        "Confidence":0.81
+    }
+]

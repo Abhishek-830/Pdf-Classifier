@@ -1,0 +1,7 @@
+File Name,Category,Confidence
+accounts.pdf,Finance,0.7
+claim_2026.pdf,Finance,0.8
+health_summary.pdf,Medical,0.86
+lab_result_update.pdf,Medical,0.84
+training_certificate.pdf,Education,0.8
+workshop_records.pdf,Education,0.81
